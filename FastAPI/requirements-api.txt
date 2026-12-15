@@ -1,0 +1,8 @@
+anyio==4.4.0
+fastapi==0.115.11
+pydantic==2.10.6
+pydantic-settings==2.11.0
+pymongo==4.12.1
+python-multipart==0.0.20
+starlette==0.46.1
+uvicorn==0.34.0
